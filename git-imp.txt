@@ -1,0 +1,21 @@
+we have to locate our file in command prompt
+code = cd /
+
+for going in another drive
+code = cd /d "location of the files"
+
+"dir" is used for searching all the file in folders
+
+for initilize the git reprosatart
+code = git init
+
+for global configaration
+code = git config --global user.name "name of github account"
+code = git config --global user.email "email of github account"
+
+for checcking the file is tracked by a git account
+code = git status
+
+for addind the untracked file 
+code = git add "file name"
+
